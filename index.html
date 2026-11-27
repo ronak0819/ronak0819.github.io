@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ronak Komandla</title>
+  <meta name="description" content="Ronak Komandla builds AI systems that plan in concepts, reason in the open, and ask before they act. Selected work: CNLA, NEXUS and MEDNEX.">
+  <meta name="theme-color" content="#0E2019">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to projects</a>
+
+  <header class="nav" id="nav">
+    <a class="nav__mark" href="#top" aria-label="Back to top">
+      <span class="nav__glyph" aria-hidden="true"></span>
+      Ronak Komandla
+    </a>
+    <nav aria-label="Sections">
+      <ul class="nav__links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#toolbox">Toolbox</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="nav__gh" href="https://github.com/ronak0819" target="_blank" rel="noopener">GitHub</a>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="hero__light" aria-hidden="true"></div>
+      <div class="hero__text">
+        <p class="hero__hello">Hi, I’m</p>
+        <div class="hero__name-wrap">
+          <h1 id="hero-name" class="hero__name is-hidden"><span>Ronak</span> <span>Komandla</span></h1>
+          <canvas class="hero__resolve" aria-hidden="true"></canvas>
+        </div>
+        <p class="hero__levels" aria-hidden="true">
+          <span>1</span><span>2</span><span>4</span><span>8</span><span>16</span><span>32</span><span>64</span>
+        </p>
+        <p class="hero__lead">I build AI systems that plan in concepts, reason in the open, and ask before they act.</p>
+        <p class="hero__sub">Independent builder in Hyderabad, working on language architectures, autonomous agents and reasoning you can inspect.</p>
+        <div class="hero__cta">
+          <a class="btn btn--sun" href="#work">See the work</a>
+          <a class="btn btn--ghost" href="https://github.com/ronak0819" target="_blank" rel="noopener">github.com/ronak0819</a>
+        </div>
+      </div>
+      <figure class="hero__portrait">
+        <div class="hero__photo">
+          <img src="assets/ronak.webp" alt="Ronak Komandla in a white shirt, standing in sunlit woodland" width="1086" height="1448" fetchpriority="high">
+        </div>
+        <figcaption>
+          <span>Hyderabad, India</span>
+          <span>Python, PyTorch, NumPy</span>
+        </figcaption>
+      </figure>
+      <a class="hero__scroll" href="#about" aria-label="Scroll to introduction"><span></span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about" aria-label="Introduction">
+      <p class="about__text" data-lit>
+        Most language models pick the next word and hope the meaning follows. This year I have been working the other way round: decide what to say as explicit concepts first, then find the words, and check every sentence against the plan. The same habit runs through the work here. CNLA plans before it writes. MEDNEX shows its reasoning instead of hiding it. NEXUS asks permission before it touches your machine.
+      </p>
+    </section>
+
+    <!-- WORK: horizontal slider -->
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="work__sticky">
+        <div class="work__head">
+          <h2 id="work-title" class="work__title">Selected work</h2>
+          <div class="work__meter" aria-hidden="true">
+            <span class="work__count"><b id="workIndex">1</b> of 4</span>
+            <span class="work__bar"><i id="workBar"></i></span>
+          </div>
+          <div class="work__nav">
+            <button class="arrow" id="workPrev" aria-label="Previous project">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+            </button>
+            <button class="arrow" id="workNext" aria-label="Next project">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="work__track" id="workTrack">
+
+          <!-- CNLA -->
+          <article class="panel" id="p-cnla" aria-labelledby="cnla-t" style="--tint:#F4C95D">
+            <div class="panel__copy">
+              <p class="panel__kind">Research architecture</p>
+              <h3 id="cnla-t" class="panel__name">CNLA</h3>
+              <p class="panel__full">Concept Native Language Architecture</p>
+              <p>A language architecture that writes text without next-token prediction. Each answer is planned as concept units drawn from 107,519 concepts, then written as a six-level hierarchy of codes where every code in a level is predicted at once.</p>
+              <p>Version 3 adds a PyTorch-trained realizer with engram memory and JEPA alignment. No pretrained model, no teacher LLM.</p>
+              <dl class="stats">
+                <div>
+                  <dt>Unseen plan types, verified first try</dt>
+                  <dd><span class="stat__bar" style="--v:65.2"><i></i></span><b>65.2%</b><small>V2 was 30.3%</small></dd>
+                </div>
+                <div>
+                  <dt>Deployment model</dt>
+                  <dd><span class="stat__bar" style="--v:90.2"><i></i></span><b>90.2%</b><small>V2 was 64.5%</small></dd>
+                </div>
+              </dl>
+              <ul class="chips"><li>Python</li><li>PyTorch</li><li>NumPy</li></ul>
+              <a class="link" href="https://github.com/ronak0819/CNLA" target="_blank" rel="noopener">View CNLA on GitHub</a>
+            </div>
+            <div class="panel__demo demo-cnla" aria-label="Interactive demo: coarse-to-fine generation">
+              <div class="demo__bar">
+                <span>Ask a question</span>
+              </div>
+              <div class="cnla__qs" role="radiogroup" aria-label="Choose a question">
+                <button role="radio" aria-checked="true" data-q="0">Where is the book?</button>
+                <button role="radio" aria-checked="false" data-q="1">Who owns the bike?</button>
+                <button role="radio" aria-checked="false" data-q="2">What happened to the ice?</button>
+              </div>
+              <div class="cnla__plan" aria-live="polite">
+                <span class="cnla__label">Concept plan</span>
+                <ol class="cnla__units" id="cnlaUnits"></ol>
+              </div>
+              <div class="cnla__levels" id="cnlaLevels" aria-hidden="true"></div>
+              <p class="cnla__out" id="cnlaOut" aria-live="polite">&nbsp;</p>
+              <button class="btn btn--forest" id="cnlaGo">Generate answer</button>
+            </div>
+          </article>
+
+          <!-- NEXUS -->
+          <article class="panel" id="p-nexus" aria-labelledby="nexus-t" style="--tint:#9DD3B5">
+            <div class="panel__copy">
+              <p class="panel__kind">Autonomous agent</p>
+              <h3 id="nexus-t" class="panel__name">NEXUS</h3>
+              <p class="panel__full">Adaptive unified reasoning architecture</p>
+              <p>An agent platform that can operate the computer it runs on. A five-phase Brain Box (understand, experts, challenge, refine, synthesize), a five-tier memory, GUI automation through NexusClaw and a coding engine called NexusCode.</p>
+              <p>All of it sits behind a command line that is safe by default: nothing acts until you approve it.</p>
+              <ul class="chips"><li>Python</li><li>SQLite</li><li>ChromaDB</li><li>OpenRouter</li></ul>
+              <a class="link" href="https://github.com/ronak0819/NEXUS" target="_blank" rel="noopener">View NEXUS on GitHub</a>
+            </div>
+            <div class="panel__demo demo-nexus" aria-label="Interactive demo: the NEXUS cognitive cycle">
+              <div class="demo__bar"><span>Every cycle, in order</span></div>
+              <div class="nexus__stage">
+                <svg class="nexus__ring" viewBox="0 0 320 320" aria-hidden="true">
+                  <circle class="nexus__track" cx="160" cy="160" r="120"/>
+                  <circle class="nexus__progress" id="nexusArc" cx="160" cy="160" r="120"/>
+                </svg>
+                <ol class="nexus__steps" id="nexusSteps">
+                  <li data-i="0">Observe</li>
+                  <li data-i="1">Decide</li>
+                  <li data-i="2">Permission</li>
+                  <li data-i="3">Act</li>
+                  <li data-i="4">Verify</li>
+                  <li data-i="5">Remember</li>
+                </ol>
+                <div class="nexus__core" id="nexusCore">
+                  <p class="nexus__task">Sort my Downloads folder by file type</p>
+                  <button class="btn btn--forest btn--sm" id="nexusRun">Run task</button>
+                </div>
+              </div>
+              <div class="nexus__ask" id="nexusAsk" hidden>
+                <p>NEXUS wants to move 42 files into 5 new folders inside Downloads.</p>
+                <div>
+                  <button class="btn btn--forest btn--sm" id="nexusAllow">Allow</button>
+                  <button class="btn btn--line btn--sm" id="nexusDeny">Deny</button>
+                </div>
+              </div>
+              <p class="nexus__log" id="nexusLog" aria-live="polite">Waiting for a task.</p>
+            </div>
+          </article>
+
+          <!-- MEDNEX -->
+          <article class="panel" id="p-mednex" aria-labelledby="mednex-t" style="--tint:#F2A7A0">
+            <div class="panel__copy">
+              <p class="panel__kind">Explainable reasoning</p>
+              <h3 id="mednex-t" class="panel__name">MEDNEX</h3>
+              <p class="panel__full">A non-LLM health-information agent</p>
+              <p>A local, deterministic chat that is deliberately not an LLM. It recognises a fixed list of symptom phrases, catches common misspellings, and never reads “no fever” as fever.</p>
+              <p>A separate reasoning-agent mode combines graph, symbolic, Bayesian and classical ML engines on fictional cases and writes out an explainability report of how it got there.</p>
+              <ul class="chips"><li>Python standard library</li><li>Bayesian inference</li><li>HTML, CSS, JS</li></ul>
+              <a class="link" href="https://github.com/ronak0819/MEDNEX" target="_blank" rel="noopener">View MEDNEX on GitHub</a>
+            </div>
+            <div class="panel__demo demo-med" aria-label="Interactive demo: symptom phrase parser">
+              <div class="demo__bar"><span>Try the parser</span></div>
+              <label class="med__label" for="medIn">Describe how you feel</label>
+              <div class="med__field">
+                <input id="medIn" type="text" value="I have a sore throat and a runy nose but no fever" autocomplete="off" spellcheck="false">
+              </div>
+              <div class="med__tokens" id="medTokens" aria-hidden="true"></div>
+              <div class="med__result" aria-live="polite">
+                <div>
+                  <h4>Recognised</h4>
+                  <ul id="medYes"></ul>
+                </div>
+                <div>
+                  <h4>Ruled out by you</h4>
+                  <ul id="medNo"></ul>
+                </div>
+              </div>
+              <p class="demo__note">Demo of the phrase parser only. Like MEDNEX itself, this is not medical advice.</p>
+            </div>
+          </article>
+
+          <!-- ZEPTO -->
+          <article class="panel" id="p-zepto" aria-labelledby="zepto-t" style="--tint:#C9B6F2">
+            <div class="panel__copy">
+              <p class="panel__kind">Data and AI capstone</p>
+              <h3 id="zepto-t" class="panel__name">Zepto capstone</h3>
+              <p class="panel__full">Scraping, machine learning and RAG in one project</p>
+              <p>Three connected modules: a scraping pipeline that cleans prices, converts currency and loads SQLite; Titanic EDA with classification, imbalance handling and tuning; and an offline-first RAG support assistant served as an API.</p>
+              <ul class="chips"><li>pandas</li><li>SQLite</li><li>Sentence Transformers</li><li>ChromaDB</li><li>LangGraph</li><li>FastAPI</li><li>pytest</li></ul>
+              <a class="link" href="https://github.com/ronak0819/zepto-capstone-project" target="_blank" rel="noopener">View the capstone on GitHub</a>
+            </div>
+            <div class="panel__demo demo-zepto" aria-label="Interactive demo: module pipelines">
+              <div class="demo__bar"><span>Pick a module</span></div>
+              <div class="zep__tabs" role="tablist" aria-label="Modules">
+                <button role="tab" aria-selected="true" data-m="0">data_pipeline</button>
+                <button role="tab" aria-selected="false" data-m="1">analytics</button>
+                <button role="tab" aria-selected="false" data-m="2">support_assistant</button>
+              </div>
+              <ol class="zep__flow" id="zepFlow" role="tabpanel"></ol>
+              <p class="zep__cmd"><code id="zepCmd"></code></p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TOOLBOX -->
+    <section class="toolbox" id="toolbox" aria-labelledby="tb-title">
+      <h2 id="tb-title">What I build with</h2>
+      <div class="toolbox__grid">
+        <div>
+          <h3>Models and learning</h3>
+          <p>PyTorch and NumPy, trained from scratch. Engram memory, grouped-query attention, JEPA alignment, Bayesian and symbolic reasoning, classical ML with pandas.</p>
+          <p class="toolbox__where">Used in CNLA, MEDNEX and the Zepto capstone</p>
+        </div>
+        <div>
+          <h3>Agents and retrieval</h3>
+          <p>Multi-model pipelines over OpenRouter, GUI automation, tool pipelines with approval gates, tiered memory in SQLite and ChromaDB, RAG with Sentence Transformers and LangGraph.</p>
+          <p class="toolbox__where">Used in NEXUS and the Zepto capstone</p>
+        </div>
+        <div>
+          <h3>Interfaces</h3>
+          <p>Command-line tools, FastAPI services, Python standard-library servers, and HTML, CSS and JavaScript without frameworks.</p>
+          <p class="toolbox__where">Used in all four</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="ct-title">
+      <h2 id="ct-title" class="contact__big">Let’s build something that thinks before it speaks.</h2>
+      <p class="contact__sub">Open to research collaborations, internships and interesting problems.</p>
+      <div class="contact__links">
+        <a class="btn btn--sun" href="mailto:ronak.komandla@gmail.com">Email me</a>
+        <a class="btn btn--ghost" href="https://github.com/ronak0819" target="_blank" rel="noopener">Follow on GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© 2026 Ronak Komandla</p>
+    <p>Hyderabad, India</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
